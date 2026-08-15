@@ -118,8 +118,6 @@ Sales-Data-Analysis/
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot below.
-
 ![Power BI Dashboard](images/dashboard.png)
 
 ---
@@ -133,7 +131,6 @@ Sales-Data-Analysis/
    - pandas
    - numpy
    - matplotlib
-   - seaborn
 3. Run all notebook cells.
 
 ### SQL
